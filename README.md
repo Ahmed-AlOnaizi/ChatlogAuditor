@@ -152,7 +152,7 @@ Behavior:
 
 Recommended extensions:
 
-1. Add user-level slices (`username`, `denodorole`) in dashboard filters.
+1. Add user-level slices (`username`, ) in dashboard filters.
 2. Add time-window presets (last 7 days, last 30 days).
 3. Add latency SLA metrics (P50/P90/P95) as separate KPI cards.
 4. Export filtered dashboard data to CSV from the browser.
