@@ -1,0 +1,922 @@
+issue,record_id,user_request_snippet,airesponse_snippet,answer_snippet,sql_snippet
+placeholder_or_empty,4,show me the postpaid gross adds for last 7 days group by day,"{""answer"":""Here are the postpaid gross adds for the last 7 days, grouped by day:\n\n| **Date**     | **Total Gross Adds** |\n|--------------|-----------------------|\n| 12/12/2025   | **42**       ...",""":""Here are the postpaid gross adds for the last 7 days, grouped by day:\n\n| **Date**     | **Total Gross Adds** |\n|--------------|-----------------------|\n| 12/12/2025   | **42**               ...","SELECT ""period"", SUM(""total_postpaid_mobile_consumer_gross_adds"") AS ""total_gross_adds""
+FROM ""data_mentor"".""bv_gp_dm_b2cpostpaidkpisgrossaddsmobile""
+WHERE ""period"" BETWEEN ADDDAY(NOW(), -7) AND NOW..."
+placeholder_or_empty,6,"what is the total churn postpaid and prepaid for last 7 days ,group by day","{""answer"":""Here is the total churn for postpaid and prepaid over the last 7 days, grouped by day:\n\n| **Date**     | **Total Churn** |\n|--------------|------------------|\n| 12/12/2025   | **1,55...",""":""Here is the total churn for postpaid and prepaid over the last 7 days, grouped by day:\n\n| **Date**     | **Total Churn** |\n|--------------|------------------|\n| 12/12/2025   | **1,553**     ...","SELECT 
+    ""p"".""period"", 
+    SUM(""p"".""total_prepaid_churn_mobile_count"") + SUM(""po"".""total_postpaid_mobile_consumer_churn_total"") AS ""total_churn""
+FROM 
+    ""data_mentor"".""bv_gp_dm_prepaidkpis_ch..."
+placeholder_or_empty,8,show me the postpaid gross adds internet for last 7 days group by day,"{""answer"":""Here are the postpaid gross adds for internet over the last 7 days, grouped by day:\n\n| **Date**     | **Total Gross Adds** |\n|--------------|-----------------------|\n| 12/13/2025   |...",""":""Here are the postpaid gross adds for internet over the last 7 days, grouped by day:\n\n| **Date**     | **Total Gross Adds** |\n|--------------|-----------------------|\n| 12/13/2025   | 3      ...","SELECT ""period"", SUM(""b2b_postpaid_grossaddsinternet_total"") AS ""total_gross_adds""
+FROM ""data_mentor"".""bv_gp_dm_b2bpostpaidkpisgrossaddsinternet""
+WHERE ""period"" BETWEEN ADDDAY(NOW(), -7) AND NOW()
+..."
+placeholder_or_empty,20,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,21,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,22,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,24,hi,"{""answer"":""Based on the data provided, a **bar** chart would be the best option to visualize the dominant locations throughout different times of the day for each customer.\n\nDISCLAIMER: This resp...",""":""Based on the data provided, a **bar** chart would be the best option to visualize the dominant locations throughout different times of the day for each customer.\n\n",
+placeholder_or_empty,25,,,,
+placeholder_or_empty,26,hi,"{""answer"":""Based on the data provided, a **bar** chart would be the best option to visualize the dominant locations and their respective counts throughout different times of the day.\n\nDISCLAIMER:...",""":""Based on the data provided, a **bar** chart would be the best option to visualize the dominant locations and their respective counts throughout different times of the day.\n\n",
+placeholder_or_empty,27,,,,
+placeholder_or_empty,28,How many customer complaints monthly trend for 2025 ? ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,31,What is the total gross monthly trend for the 2025,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,32,What is the total gross monthly trend for the 2025,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,33,what is the call setup seccess rate monthly trend for 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,35,What is total Postpaid B2C Revenue monthy trend for 2025,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,36,How many customer complaints about network has been raised for last hour? ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,37,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,39,compare total B2C gross add vs total B2C churn on 13 Dec 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 404""}}",,
+placeholder_or_empty,40,what is total B2C gross add and total B2C churn on 13 Dec 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 404""}}",,
+placeholder_or_empty,42,Hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,43,Hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,46,hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,50,what are network remedies in last two hours,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,54,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,55,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,57,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,58,what is the total open invoice amount today?,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,59,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,62,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,67,What is the total gross monthly trend in 2025 ?,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,69,What is the total gross monthly trend in 2025 ?,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,73,what are network related remedies in last 2 hour,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,74,الو,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,77,what is the top 5 bad site for Nov 2025,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,79,how are you ?,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,80,what is the total postpaid data broadband gross add in Sep 2025?,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,81,compare total B2C gross add on 13 Dec 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 404""}}",,
+placeholder_or_empty,86,Hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,89,How many customer complaints about network has been raised hourly trend for yesterday? ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,90,How many customer complaints about network has been raised hourly trend for yesterday? ,"{""message"":""Error sending message"",""error"":{""message"":""socket hang up""}}",,
+placeholder_or_empty,95,get total complaint trend hourly for today ?,"{""answer"":""Here is the total complaint trend hourly for today:\n\n| **Hour ID** | **Total Complaints** |\n|-------------|----------------------|\n| 2025121600  | 1                    |\n| 202512160...",""":""Here is the total complaint trend hourly for today:\n\n| **Hour ID** | **Total Complaints** |\n|-------------|----------------------|\n| 2025121600  | 1                    |\n| 2025121602  | 1  ...","SELECT 
+    ""hourid"", 
+    SUM(""total_remedies"") AS ""total_complaints""
+FROM 
+    ""data_mentor"".""bv_gp_dm_remedy_kpis_hourly""
+WHERE 
+    ""transaction_date"" >= TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-12-1..."
+placeholder_or_empty,97,what is the call drop rate monthly trend for 2025,"{""answer"":""There are no results available for the monthly trend of the call drop rate for 2025. This may be due to the generated SQL query not returning any data. I suggest reviewing the query to e...",""":""There are no results available for the monthly trend of the call drop rate for 2025. This may be due to the generated","SELECT  
+    ""month"",  
+    DIV(CAST(""t_vc_local_onnet_tot_cnt"" AS FLOAT), CAST(""t_vc_tot_cnt"" AS FLOAT)) * 100 AS ""call_drop_rate""  
+FROM  
+    ""data_mentor"".""bv_gp_rep_pos_customer_trf_rev""  
+WHE..."
+placeholder_or_empty,98,what is the call volume for the 4G network monthly trend for 2025,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,101,what is the top 5 bad site for Nov 2025,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,102,what is the top 5 bad site for Nov 2025,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,103,what is B2C vs B2B for Sep 2025 ?,"{""answer"":""In September 2025, the financial metrics are as follows: **Total B2C Revenue** is **KWD 15,945,343,673.11**, **Total B2B Active Base Internet** is **123,209,268**, and **Total B2B Active...",""":""In September 2025, the financial metrics are as follows: **Total B2C Revenue** is **KWD 15,945,343,673.11**, **Total B2B Active Base Internet** is **123,209,268**, and **Total B2B Active Base Mo...","SELECT 
+    SUM(""b2c"".""b2c_postpaid_revenue"") AS ""Total B2C Revenue (KWD)"", 
+    SUM(""b2b_internet"".""b2b_postpaid_active_base_internet_totals"") AS ""Total B2B Active Base Internet"", 
+    SUM(""b2b_mo..."
+placeholder_or_empty,109,hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,114,hi,"{""answer"":""Based on the data provided, a **bar** chart would be the best option to visualize the dominant locations for each customer throughout different times of the day.\n\nDISCLAIMER: This resp...",""":""Based on the data provided, a **bar** chart would be the best option to visualize the dominant locations for each customer throughout different times of the day.\n\n",
+placeholder_or_empty,115,,,,
+placeholder_or_empty,116,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,117,total active base as of october 2025,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,118,what is total postpaid B2C Revenue for 2025 Monthly trend base?,,,
+placeholder_or_empty,121,What are total port out customer in Oct 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,122,What are total port out customer in Oct 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,124,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Error sending message"",""error"":{""message"":""connect ECONNREFUSED 10.156.18.50:8008""}}",,
+placeholder_or_empty,125,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Error sending message"",""error"":{""message"":""connect ECONNREFUSED 10.156.18.50:8008""}}",,
+placeholder_or_empty,126,What is the total churn/terminations in Oct 2025? ,"{""answer"":""The total churn/terminations in October 2025 is **64,077**. A **bar** chart would be the best option to visualize this data.\n\nDISCLAIMER: This response has been generated based on an L...",""":""The total churn/terminations in October 2025 is **64,077**. A **bar** chart would be the best option to visualize this data.\n\n","SELECT SUM(""total_churn"") AS ""Total Churn""
+FROM ""data_mentor"".""bv_gp_dm_totalchurn""
+WHERE ""period"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-10-01') AND TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-10-31');"
+placeholder_or_empty,127,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Error sending message"",""error"":{""message"":""connect ECONNREFUSED 10.156.18.50:8008""}}",,
+placeholder_or_empty,128,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Error sending message"",""error"":{""message"":""connect ECONNREFUSED 10.156.18.50:8008""}}",,
+placeholder_or_empty,130,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Error sending message"",""error"":{""message"":""connect ECONNREFUSED 10.156.18.50:8008""}}",,
+placeholder_or_empty,131,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,132,How many customer complaints about network has been raised for last hour? ,"{""answer"":""It seems there was an error with the query, which may have caused no results to be returned. Please check the query for any issues. A **bar** chart would be a suitable option to visualiz...",""":""It seems there was an error with the query, which may have caused no results to be returned. Please check the query for any issues. A **bar** chart would be a suitable option to visualize the nu...","SELECT COUNT(""entry_id"") AS ""complaint_count""
+FROM ""data_mentor"".""bv_ods_oracle_hpd_help_desk""
+WHERE ""zk_csa_category"" = 'Network Quality' 
+AND TO_TIMESTAMPTZ('yyyy-MM-dd HH:mm:ss', CAST(""submit_da..."
+placeholder_or_empty,133,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,134,gh,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,135,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,137,gf,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,138,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,142,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,144,what is the call drop rate monthly trend for 2025,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,152,What is the total churn/terminations in Oct 2025? ,"{""answer"":""The total churn/terminations in October 2025 is **64,077**. A **bar** chart would be the best option to visualize this data.\n\nDISCLAIMER: This response has been generated based on an L...",""":""The total churn/terminations in October 2025 is **64,077**. A **bar** chart would be the best option to visualize this data.\n\n","SELECT SUM(""total_churn"") AS ""Total Churn""  
+FROM ""data_mentor"".""bv_gp_dm_totalchurn""  
+WHERE ""period"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-10-01') AND TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-10-3..."
+placeholder_or_empty,153,hy,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,154,f,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,155,hi,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,156,What is the total churn/terminations in Oct 2025? ,"{""answer"":""The total churn/terminations in October 2025 is **64,077**. A **bar** chart would be the best option to visualize this data.\n\nDISCLAIMER: This response has been generated based on an L...",""":""The total churn/terminations in October 2025 is **64,077**. A **bar** chart would be the best option to visualize this data.\n\n","SELECT 
+    SUM(""total_churn"") AS ""Total Churn""
+FROM 
+    ""data_mentor"".""bv_gp_dm_totalchurn""
+WHERE 
+    ""period"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-10-01') AND TO_TIMESTAMPTZ('yyyy-MM-dd',..."
+placeholder_or_empty,157,how are you ?,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,158,how are you ?,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,159,how are you ?,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,161,hi,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,163,,,,
+placeholder_or_empty,164,how are you ?,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,173,what are the top 5 sites that has high latency ,"{""answer"":""It seems that there was an issue connecting to the server, which may have caused the query to fail. Please check the connection settings or try running the query again. Once you have the...",""":""It seems that there was an issue connecting to the server, which may have caused the query to fail. Please check the connection settings or try running the query again. Once you have the results...","SELECT ""host"", SUM(""tot_vol"") AS ""Total_Volume""  
+FROM ""data_mentor"".""bv_bd_cvm_web_cat_pilot_output_symantech_v3""  
+GROUP BY ""host""  
+ORDER BY ""Total_Volume"" DESC  
+LIMIT 5;"
+placeholder_or_empty,174,what is the top 5 site with high latency for Nov 2025,"{""answer"":""It appears that there are no results for the top 5 sites with high latency for November 2025. This may be due to the generated query not returning any data. I suggest reviewing the query...",""":""It appears that there are no results for the top 5 sites with high latency for November 2025. This may be due to the generated query not returning any data. I suggest reviewing the query to ensu...","SELECT ""host"", ""kpi_2"" AS ""latency""
+FROM ""data_mentor"".""bv_bd_cvm_web_cat_pilot_output_month_symantech""
+WHERE ""date_month"" = '202507'
+ORDER BY ""latency"" DESC
+LIMIT 5;"
+placeholder_or_empty,176,What is total Postpaid B2C Revenue of Octorber 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,177,How many customer complaints about network has been raised for last hour? ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,179,What are total port out customer in Oct 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,180,How many iphone 17 has been sold for last hour? ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,181,hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,186,What is the total churn/terminations in Oct 2025? ,"{""answer"":""The total churn/terminations in October 2025 is **64,077**. A **bar** chart would be the best option to visualize this data.\n\nDISCLAIMER: This response has been generated based on an L...",""":""The total churn/terminations in October 2025 is **64,077**. A **bar** chart would be the best option to visualize this data.\n\n","SELECT SUM(""total_churn"") AS ""Total Churn"" 
+FROM ""data_mentor"".""bv_gp_dm_totalchurn"" 
+WHERE ""period"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-10-01') AND TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-10-31');"
+placeholder_or_empty,187,hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,189,What is the total churn/terminations in Oct 2025? ,"{""answer"":""The total churn/terminations in October 2025 is **64,077**. A **bar** chart would be the best option to visualize this data.\n\nDISCLAIMER: This response has been generated based on an L...",""":""The total churn/terminations in October 2025 is **64,077**. A **bar** chart would be the best option to visualize this data.\n\n","SELECT SUM(""total_churn"") AS ""Total Churn""
+FROM ""data_mentor"".""bv_gp_dm_totalchurn""
+WHERE ""period"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-10-01') AND TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-10-31');"
+placeholder_or_empty,191,What are the postpaid gross adds on 15 Dec 2025?,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,192,What is the total churn/terminations in Oct 2025? ,"{""answer"":""The total churn/terminations in October 2025 is **111,104 KWD**. A **bar** chart would be the best option to visualize this data.\n\nDISCLAIMER: This response has been generated based on...",""":""The total churn/terminations in October 2025 is **111,104 KWD**. A **bar** chart would be the best option to visualize this data.\n\n","SELECT 
+    SUM(""churn"".""total_churn"") + 
+    SUM(""b2b_mobile"".""b2b_mobile_postpaid_churn_totals"") + 
+    SUM(""b2c_mobile"".""total_postpaid_mobile_consumer_churn_total"") + 
+    SUM(""prepaid_mobile""...."
+placeholder_or_empty,193,hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,198,what is iphone users vs android users in 2025,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,199,Hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,200,Hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,202,hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,203,hi,"{""answer"":""**A pie chart** would be the best option to visualize the dominant locations for each time of day based on the provided data.\n\nDISCLAIMER: This response has been generated based on an ...",""":""**A pie chart** would be the best option to visualize the dominant locations for each time of day based on the provided data.\n\n",
+placeholder_or_empty,204,,,,
+placeholder_or_empty,207,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,208,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,209,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,212,hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,219,what are total activr base as of october 2025,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,220,hi,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,225,get total complaint trend hourly for today ?,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,227,d,"{""answer"":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""sql_query"":"""",""query_explanation"":"""",""tokens"":{""input_tokens"":0,""...",""":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""",
+placeholder_or_empty,228,Hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,229,what is the time now ?,"{""answer"":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""sql_query"":"""",""query_explanation"":"""",""tokens"":{""input_tokens"":0,""...",""":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""",
+placeholder_or_empty,230,where is Zain location in Kuwiat ?,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,238,Hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,240,What is the time now ?,"{""answer"":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""sql_query"":"""",""query_explanation"":"""",""tokens"":{""input_tokens"":0,""...",""":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""",
+placeholder_or_empty,241,What is the time now ?,"{""answer"":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""sql_query"":"""",""query_explanation"":"""",""tokens"":{""input_tokens"":0,""...",""":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""",
+placeholder_or_empty,244,give me iphone trends by decive for 2026,"{""answer"":""Here are the iPhone trends by device for 2026:\n\n| **Device Name**                          | **Total Sold** |\n|------------------------------------------|-----------------|\n| iPhone ...",""":""Here are the iPhone trends by device for 2026:\n\n| **Device Name**                          | **Total Sold** |\n|------------------------------------------|-----------------|\n| iPhone 13 256GB...","SELECT ""name"", SUM(""total_device_sold"") AS ""total_sold"" 
+FROM ""data_mentor"".""bv_ods_dm_apple_device_sales_hourly"" 
+WHERE ""transaction_date"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2026-01-01') AND TO..."
+placeholder_or_empty,246,Hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,247,Hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,248,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,252,compare total B2C gross add vs total B2C churn on 13 Dec 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 404""}}",,
+placeholder_or_empty,253,compare total B2C gross add vs total B2C churn on 13 Dec 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 404""}}",,
+placeholder_or_empty,254,what is the total migration move from pre to post on 10 Dec 2025,"{""answer"":""It appears that there was an issue with the query, as the view 'alternative_table' was not found. This may be the reason why the total migration move from pre to post on 10 Dec 2025 coul...",""":""It appears that there was an issue with the query, as the view 'alternative_table' was not found. This may be the reason why the total migration move from pre to post on 10 Dec 2025 could not be...","SELECT SUM(""migrations_post_to_pre_total"") AS ""total_migrations""
+FROM ""data_mentor"".""alternative_table""  -- Replace with an accessible table or view
+WHERE ""period"" = TO_TIMESTAMPTZ('yyyy-MM-dd', '2..."
+placeholder_or_empty,255,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,257,what is total postpaid revenue as of november 2025,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,263,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,264,total,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,265,what is the total sales of iphone devices in the last 7 days,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,266,Good afternoon,"{""answer"":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""sql_query"":"""",""query_explanation"":"""",""tokens"":{""input_tokens"":0,""...",""":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""",
+placeholder_or_empty,267,good morning ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,268,can you assist me?,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,269,how old are you?,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,270,hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,271,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,272,Hi,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,274,what are the total active base as of 14 Dec 2025,"{""answer"":""It appears that there was an issue retrieving the information regarding the total active base as of 14 Dec 2025, as the view 'alternative_table' was not found. You may want to check the ...",""":""It appears that there was an issue retrieving the information regarding the total active base as of 14 Dec 2025, as the view 'alternative_table' was not found. You may want to check the query or...","-- Assuming an alternative table or view exists, replace ""alternative_table"" with the correct name
+SELECT SUM(""Total_Active_subscriber_base"") AS ""Total_Active_Base""
+FROM ""data_mentor"".""alternative_..."
+placeholder_or_empty,278,what is the trend for iphone devices sales in 2025,"{""answer"":""In 2025, the trend for iPhone device sales shows the following total devices sold at different hours:\n\n| Hour ID      | Total Devices Sold |\n|--------------|--------------------|\n| 2...",""":""In 2025, the trend for iPhone device sales shows the following total devices sold at different hours:\n\n| Hour ID      | Total Devices Sold |\n|--------------|--------------------|\n| 2025-12-1...","SELECT 
+    ""hourid"", 
+    SUM(""total_device_sold"") AS ""total_devices_sold"" 
+FROM 
+    ""data_mentor"".""bv_ods_dm_apple_device_sales_hourly"" 
+WHERE 
+    ""name"" LIKE 'iPhone%' 
+    AND ""transaction_da..."
+placeholder_or_empty,280,What is the total sales of iPhone devices on 22 Dec 2025 ?,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,281,what are total network remedies in november 2025,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,284,What is the Netflix usage for 07-Jan-2025,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,285,What is the Netflix usage for 07-Jan-2025,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,292,hi,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,294,where is Zain location in Kuwiat ?,"{""answer"":""There are no results available regarding the location of Zain in Kuwait. This may be due to the generated query not returning any data. You might want to check the query for accuracy or ...",""":""There are no results available regarding the location of Zain in Kuwait. This may be due to the generated query not returning any data. You might want to check the query for accuracy or try a di...","SELECT ""latitude"", ""longitude"" 
+FROM ""data_mentor"".""p_bv_bd_dim_site_location"" 
+WHERE ""area"" = 'Zain Area';"
+placeholder_or_empty,295,What is the Netflix usage for 07-Jan-2025,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,299,tgh,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,301,what is the total prepaid recharges in Oct 2025,"{""answer"":""It appears that there are no results available for the total prepaid recharges in October 2025, possibly due to the generated query not returning any data. You may want to check the quer...",""":""It appears that there are no results available for the total prepaid recharges in October 2025, possibly due to the generated query not returning any data. You may want to check the query for an...","-- This query structure assumes access to an alternative table or view that contains similar data.
+SELECT SUM(""prepaid_recharge_amount_kd"") AS ""Total Prepaid Recharge Amount KWD""
+FROM ""data_mentor""..."
+placeholder_or_empty,302,what is the total postpaid gross add on 15 Nov 2025,"{""answer"":""It appears that there is no data available for the total postpaid gross add on 15 Nov 2025, as the view 'alternative_table' was not found. This may be due to the generated SQL query. You...",""":""It appears that there is no data available for the total postpaid gross add on 15 Nov 2025, as the view 'alternative_table' was not found. This may be due to the generated","SELECT SUM(""total_postpaid_mobile_consumer_gross_adds"") AS ""Total Gross Adds""
+FROM ""data_mentor"".""alternative_table""  -- Placeholder for an accessible table
+WHERE ""period"" = TO_TIMESTAMPTZ('MM/dd/y..."
+placeholder_or_empty,307,what is total revenue as of 30 Nov 2025?,,,
+placeholder_or_empty,308,hi,,,
+placeholder_or_empty,309,hi,,,
+placeholder_or_empty,310,hi,,,
+placeholder_or_empty,311,hi,,,
+placeholder_or_empty,312,hi,,,
+placeholder_or_empty,313,hi,,,
+placeholder_or_empty,328,What is the time now ?,"{""answer"":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""sql_query"":"""",""query_explanation"":"""",""tokens"":{""input_tokens"":0,""...",""":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""",
+placeholder_or_empty,330,Hi,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,331,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,332,What is the time now ?,"{""answer"":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""sql_query"":"""",""query_explanation"":"""",""tokens"":{""input_tokens"":0,""...",""":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""",
+placeholder_or_empty,333,What is the time now ?,"{""answer"":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""sql_query"":"""",""query_explanation"":"""",""tokens"":{""input_tokens"":0,""...",""":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""",
+placeholder_or_empty,334,what is the time now ,"{""answer"":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""sql_query"":"""",""query_explanation"":"""",""tokens"":{""input_tokens"":0,""...",""":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""",
+placeholder_or_empty,335,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,336,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,338,what is 5G network complaints on hourly basis on 15 Dec 2025,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,339,hi,,,
+placeholder_or_empty,340,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,341,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,343,hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,344,hi,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+placeholder_or_empty,350,what is the time now ,"{""answer"":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""sql_query"":"""",""query_explanation"":"""",""tokens"":{""input_tokens"":0,""...",""":""Sorry, that doesn't seem something I can help you with. Are you sure that question is related to your Denodo instance?"",""",
+placeholder_or_empty,352,where is Zain location in Kuwiat ?,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,355,Hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,356,Hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,360,what are the total postpaid active base on 14 Dec 2025,"{""answer"":""It seems that there was an issue with the query, as the view 'alternative_table' was not found. This may be the reason why the total postpaid active base on 14 Dec 2025 could not be retr...",""":""It seems that there was an issue with the query, as the view 'alternative_table' was not found. This may be the reason why the total postpaid active base on 14 Dec 2025 could not be retrieved. I...","SELECT SUM(""b2c_active_base_mobile_totals"") AS ""Total Active Base""  
+FROM ""data_mentor"".""alternative_table""  -- Replace with an accessible table or view  
+WHERE ""period"" = TO_TIMESTAMPTZ('MM/dd/yyy..."
+placeholder_or_empty,364,what are the total active base as of 14 Dec 2025,"{""answer"":""It appears that the query did not return any results because the view 'alternative_table' was not found. You may want to check the view name or ensure it exists in the database.\n\nDISCL...",""":""It appears that the query did not return any results because the view 'alternative_table' was not found. You may want to check the view name or ensure it exists in the database.\n\n","SELECT SUM(""Total_Active_subscriber_base"") AS ""Total Active Base""
+FROM ""data_mentor"".""alternative_table""  -- Replace with an accessible table or view
+WHERE ""day"" = TO_TIMESTAMPTZ('yyyy-MM-dd', '202..."
+placeholder_or_empty,365,what are the total active base on 14 Dec 2025,"{""answer"":""It appears that the view 'alternative_active_base' was not found, which may indicate that there are no results available for the total active base on 14 Dec 2025. You may want to check t...",""":""It appears that the view 'alternative_active_base' was not found, which may indicate that there are no results available for the total active base on 14 Dec 2025. You may want to check the query...","-- Assuming there is an alternative table or view available for active subscribers
+SELECT ""Total_Active_subscriber_base"" 
+FROM ""data_mentor"".""alternative_active_base"" 
+WHERE ""day"" = TO_TIMESTAMPTZ(..."
+placeholder_or_empty,367,what is the active base as of 31 Oct 2025,"{""answer"":""It appears that there is no data available for the active base as of 31 Oct 2025, possibly due to the generated query not returning any results. You may want to check the query for any i...",""":""It appears that there is no data available for the active base as of 31 Oct 2025, possibly due to the generated query not returning any results. You may want to check the query for any issues or...","SELECT ""Total_Active_subscriber_base"" 
+FROM ""data_mentor"".""alternative_table""  -- Replace with an accessible table or view
+WHERE ""day"" = TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-10-31');"
+placeholder_or_empty,368,what is the gross add on 20 Oct 2025,"{""answer"":""It appears that there is no data available for the gross add on 20 Oct 2025, as the view 'alternative_table' was not found. This may be due to the generated query. You might want to chec...",""":""It appears that there is no data available for the gross add on 20 Oct 2025, as the view 'alternative_table' was not found. This may be due to the generated query. You might want to check the qu...","SELECT ""total_gross_adds"" 
+FROM ""data_mentor"".""alternative_table"" 
+WHERE ""period"" = TO_TIMESTAMPTZ('MM/dd/yyyy', '10/20/2025');"
+placeholder_or_empty,369,what is the B2C postpaid gross add on 20 Oct 2025,"{""answer"":""It appears that there is no data available for the B2C postpaid gross add on 20 Oct 2025, as the view 'alternative_table' was not found. This may be due to the generated SQL query. You m...",""":""It appears that there is no data available for the B2C postpaid gross add on 20 Oct 2025, as the view 'alternative_table' was not found. This may be due to the generated","SELECT SUM(""total_postpaid_mobile_consumer_gross_adds"") AS ""B2C_postpaid_gross_adds""
+FROM ""data_mentor"".""alternative_table""  -- Replace with an accessible table
+WHERE ""period"" = TO_TIMESTAMPTZ('MM/..."
+placeholder_or_empty,370,what is the postpaid gross add on 15 Nov 2025,"{""answer"":""It appears that there is no data available for the postpaid gross add on 15 Nov 2025, as the view 'alternative_table' was not found. This may be due to the generated SQL query. You might...",""":""It appears that there is no data available for the postpaid gross add on 15 Nov 2025, as the view 'alternative_table' was not found. This may be due to the generated","-- Assuming an alternative table or view exists that provides similar data
+SELECT SUM(""total_postpaid_mobile_consumer_gross_adds"") AS ""postpaid_gross_adds"" 
+FROM ""data_mentor"".""alternative_table""  ..."
+placeholder_or_empty,375,what is the B2C postpaid gross adds on 10 Nov 2025,"{""answer"":""It appears that there is no data available for the B2C postpaid gross adds on 10 Nov 2025, as the view 'alternative_table_or_view' was not found. This may be due to the generated SQL que...",""":""It appears that there is no data available for the B2C postpaid gross adds on 10 Nov 2025, as the view 'alternative_table_or_view' was not found. This may be due to the generated","-- Assuming an alternative table or view exists, the query would look like this:
+SELECT SUM(""alternative_gross_adds"") AS ""gross_adds""
+FROM ""data_mentor"".""alternative_table_or_view""
+WHERE ""period"" =..."
+placeholder_or_empty,376,what is total recharges on 15 Nov 2025,"{""answer"":""It appears that there is no data available for total recharges on 15 Nov 2025, as the view 'accessible_table' was not found. This may be due to the generated query. Please check the quer...",""":""It appears that there is no data available for total recharges on 15 Nov 2025, as the view 'accessible_table' was not found. This may be due to the generated query. Please check the query for an...","SELECT SUM(""prepaid_recharge_amount_kd"") AS ""Total Recharges""  
+FROM ""data_mentor"".""accessible_table""  -- Placeholder for an accessible table  
+WHERE ""period"" = TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-1..."
+placeholder_or_empty,377,what is the postpaid gross add on 10 Dec 2025,"{""answer"":""It appears that there is no data available for the postpaid gross add on 10 Dec 2025, as the view 'alternative_table' was not found. This may be due to the generated SQL query. Please ch...",""":""It appears that there is no data available for the postpaid gross add on 10 Dec 2025, as the view 'alternative_table' was not found. This may be due to the generated","SELECT SUM(""total_postpaid_mobile_consumer_gross_adds"") AS ""Total Gross Adds""  
+FROM ""data_mentor"".""alternative_table""  -- Replace with an accessible table name  
+WHERE ""period"" = TO_TIMESTAMPTZ('M..."
+placeholder_or_empty,378,what is B2C postpaid gross on 15 Nov 2025,"{""answer"":""It appears that the view **'alternative_b2c_postpaid_revenue'** was not found, which may indicate that there is no data available for the B2C postpaid gross on **15 Nov 2025**. You may w...",""":""It appears that the view **'alternative_b2c_postpaid_revenue'** was not found, which may indicate that there is no data available for the B2C postpaid gross on **15 Nov 2025**. You may want to c...","SELECT ""b2c_postpaid_revenue"" 
+FROM ""data_mentor"".""alternative_b2c_postpaid_revenue"" 
+WHERE ""month"" = TO_TIMESTAMPTZ('MM/dd/yyyy', '11/15/2025');"
+placeholder_or_empty,379,what is B2C postpaid gross add on 15 Nov 2025,"{""answer"":""It appears that there is no data available for the B2C postpaid gross add on 15 Nov 2025, possibly due to the generated query not returning any results. You may want to check the query f...",""":""It appears that there is no data available for the B2C postpaid gross add on 15 Nov 2025, possibly due to the generated query not returning any results. You may want to check the query for any i...","SELECT ""total_postpaid_mobile_consumer_gross_adds"" 
+FROM ""data_mentor"".""alternative_table""  -- Replace with an accessible table
+WHERE ""period"" = TO_TIMESTAMPTZ('MM/dd/yyyy', '11/15/2025') 
+AND ""mai..."
+placeholder_or_empty,380,what the total B2C postpaid gross add on 15 Nov 2025,"{""answer"":""It appears that there is no data available for the total B2C postpaid gross add on 15 Nov 2025, as the view 'alternative_table' was not found. This may be due to the generated SQL query....",""":""It appears that there is no data available for the total B2C postpaid gross add on 15 Nov 2025, as the view 'alternative_table' was not found. This may be due to the generated","SELECT SUM(""total_postpaid_mobile_consumer_gross_adds"") AS ""Total B2C Postpaid Gross Adds""
+FROM ""data_mentor"".""alternative_table""  -- Replace with an accessible table
+WHERE ""period"" = TO_TIMESTAMPT..."
+placeholder_or_empty,382,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,383,hi,"{""message"":""Unknown role"",""error"":{""message"":""Access Denied""}}",,
+placeholder_or_empty,386,what is total postpaid B2C Revenue for 2025 Monthly trend base?,"{""answer"":""There are no results available for the total postpaid B2C Revenue for 2025 Monthly trend base. This may be due to the generated SQL query not returning any data. You might want to check ...",""":""There are no results available for the total postpaid B2C Revenue for 2025 Monthly trend base. This may be due to the generated","SELECT ""month"", SUM(""b2c_postpaid_revenue"") AS ""Total B2C Postpaid Revenue""  
+FROM ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""  
+WHERE ""month"" BETWEEN '01/01/2025' AND '12/31/2025'  
+GROUP BY ""mo..."
+placeholder_or_empty,389,Hi,,,
+placeholder_or_empty,390,hi,,,
+placeholder_or_empty,391,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,392,What is the total  active base as of 31st Oct 2025? ,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,394,what is total postpaid B2C Revenue for 2025 Monthly trend base?,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,395,what is total postpaid B2C Revenue for 2025 Monthly trend base?,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,404,Hi,,,
+placeholder_or_empty,405,Hi,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,407,hi,"{""message"":""Token missing""}",,
+placeholder_or_empty,409,hi,,,
+placeholder_or_empty,410,Hi,,,
+placeholder_or_empty,413,What is the total  active base as of 31st Oct 2025?,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,414,what is total postpaid revenue as of november 2025,"{""answer"":""There is no data available for the total postpaid revenue as of November 2025. This may be due to the generated SQL query not returning any results. You might want to check the query for...",""":""There is no data available for the total postpaid revenue as of November 2025. This may be due to the generated","SELECT SUM(""rev_rental_tot_kd"" + ""rev_data_tot_kd"" + ""rev_sms_mo_kd"" + ""rev_sms_mt_kd"" + ""rev_vc_local_mo_kd"" + ""rev_vc_local_mt_kd"" + ""rev_vc_intl_kd"" + ""rev_sms_intl_kd"" + ""rev_roaming_tot_kd"" + ..."
+placeholder_or_empty,417,What is the total gross add in Oct 2025? ,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,418,What is total Postpaid B2C Revenue of Octorber 2025 ,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,427,what are total gross adds for end of novmber 2025,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,429,what is the iphone vs andriod devices for Jan 2025?,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,431,What is the Netflix usage for 07-Jan-2025,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,432,what is total gross adds fir november 2025,"{""message"":""Invalid or expired token""}",,
+placeholder_or_empty,441,what is total postpaid B2B and B2C Revenue for 2025 Monthly trend base ?,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+placeholder_or_empty,458,What is total Postpaid B2C Revenue of Octorber 2025?,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+too_long,11,what is total postpaid B2C Revenue for 2025 Monthly trend base?,"{""answer"":""**The total postpaid B2C Revenue for 2025 on a monthly trend is as follows:** \n\n| **Month** | **Total B2C Postpaid Revenue (KWD)** |\n|-----------|-------------------------------------...","**The total postpaid B2C Revenue for 2025 on a monthly trend is as follows:** 
+
+| **Month** | **Total B2C Postpaid Revenue (KWD)** |
+|-----------|--------------------------------------|
+| January  ...","SELECT ""month"", SUM(""b2c_postpaid_revenue"") AS ""Total B2C Postpaid Revenue""  
+FROM ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""  
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') A..."
+too_long,12,what is total postpaid B2C Revenue for 2025 Monthly trend base?,"{""answer"":""Here is the total postpaid B2C Revenue for each month in 2025:\n\n| **Month**   | **Total B2C Postpaid Revenue (KWD)** |\n|-------------|---------------------------------------|\n| Janua...","Here is the total postpaid B2C Revenue for each month in 2025:
+
+| **Month**   | **Total B2C Postpaid Revenue (KWD)** |
+|-------------|---------------------------------------|
+| January     | **23,8...","SELECT 
+    ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""Total B2C Postpaid Revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd..."
+too_long,13,what is total postpaid B2C Revenue for 2025 Monthly trend base?,"{""answer"":""**The total postpaid B2C Revenue for 2025 on a monthly trend is as follows:** \n\n| **Month** | **Total B2C Postpaid Revenue (KWD)** |\n|-----------|-------------------------------------...","**The total postpaid B2C Revenue for 2025 on a monthly trend is as follows:** 
+
+| **Month** | **Total B2C Postpaid Revenue (KWD)** |
+|-----------|--------------------------------------|
+| January  ...","SELECT ""month"", SUM(""b2c_postpaid_revenue"") AS ""Total B2C Postpaid Revenue"" 
+FROM ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE ""month"" >= '2025-01-01' AND ""month"" < '2026-01-01' 
+GROUP BY ""..."
+too_long,15,what is total recharge amount for last 7 days group by day,"{""answer"":""**The total recharge amounts for the last 7 days are as follows:**\n\n| **Day**       | **Total Recharge Amount (KWD)**         |\n|---------------|--------------------------------------...","**The total recharge amounts for the last 7 days are as follows:**
+
+| **Day**       | **Total Recharge Amount (KWD)**         |
+|---------------|------------------------------------------|
+| 12/12/...","SELECT ""day"", SUM(""total_recharges_kd"") AS ""total_recharge_amount""  
+FROM ""data_mentor"".""bv_gp_prepaid_traffic_revenue_kpi""  
+WHERE ""day"" BETWEEN ADDDAY(NOW(), -7) AND NOW()  
+GROUP BY ""day""  
+ORDE..."
+too_long,29,What is the total active base monthly trend for 2025 ?,"{""answer"":""**The total active base monthly trend for 2025** shows the following values in KWD:\n\n| **Period**   | **Total Active Base Mobile (KWD)** |\n|--------------|----------------------------...","**The total active base monthly trend for 2025** shows the following values in KWD:
+
+| **Period**   | **Total Active Base Mobile (KWD)** |
+|--------------|------------------------------------|
+| 1/...","SELECT 
+    ""period"", 
+    ""total_active_base_mobile"" AS ""Total Active Base Mobile (KWD)""
+FROM 
+    ""data_mentor"".""bv_gp_dm_totalactivebasemobile""
+WHERE 
+    ""period"" BETWEEN TO_TIMESTAMPTZ('yyyy-M..."
+too_long,70,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total B2C Postpaid Revenue (KWD)** |\n|-----------|--------------------------------------|\n|...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total B2C Postpaid Revenue (KWD)** |
+|-----------|--------------------------------------|
+| 1         | **...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_b2c_postpaid_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 20..."
+too_long,76,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total B2C Postpaid Revenue (KWD)** |\n|-----------|--------------------------------------|\n|...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total B2C Postpaid Revenue (KWD)** |
+|-----------|--------------------------------------|
+| 1         | **...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_b2c_postpaid_revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025..."
+too_long,88,what is the call setup seccess rate monthly trend for 2025 ,"{""answer"":""**The monthly trend for the call setup success rate in 2025 is as follows:**\n\n| **Month**     | **Call Setup Success Rate (%)** |\n|---------------|---------------------------------|\n...","**The monthly trend for the call setup success rate in 2025 is as follows:**
+
+| **Month**     | **Call Setup Success Rate (%)** |
+|---------------|---------------------------------|
+| January      ...","SELECT 
+    ""month"", 
+    DIV(SUM(""t_vc_local_onnet_tot_cnt""), NULLIF(SUM(""t_vc_local_onnet_tot_cnt"") + SUM(""t_vc_local_offnet_tot_cnt""), 0)) * 100 AS ""call_setup_success_rate""
+FROM 
+    ""data_ment..."
+too_long,91,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 K...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,95,get total complaint trend hourly for today ?,"{""answer"":""Here is the total complaint trend hourly for today:\n\n| **Hour ID** | **Total Complaints** |\n|-------------|----------------------|\n| 2025121600  | 1                    |\n| 202512160...",""":""Here is the total complaint trend hourly for today:\n\n| **Hour ID** | **Total Complaints** |\n|-------------|----------------------|\n| 2025121600  | 1                    |\n| 2025121602  | 1  ...","SELECT 
+    ""hourid"", 
+    SUM(""total_remedies"") AS ""total_complaints""
+FROM 
+    ""data_mentor"".""bv_gp_dm_remedy_kpis_hourly""
+WHERE 
+    ""transaction_date"" >= TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-12-1..."
+too_long,96,What is the total gross monthly trend for the 2025,"{""answer"":""The total gross monthly trend for 2025 shows the following values in KWD:\n\n| Month | Total Gross Adds (KWD) |\n|-------|-------------------------|\n| 1     | 73,977                  |\...","The total gross monthly trend for 2025 shows the following values in KWD:
+
+| Month | Total Gross Adds (KWD) |
+|-------|-------------------------|
+| 1     | 73,977                  |
+| 2     | 62,02...","SELECT 
+    SUM(""t"".""total_gross_adds"") AS ""Total Gross Adds""
+FROM 
+    ""data_mentor"".""bv_gp_dm_totalgrossadds"" AS t
+WHERE 
+    ""t"".""period"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') AND T..."
+too_long,99,what is the call volume for the 4G network monthly trend for 2025,"{""answer"":""Here is the monthly trend for the call volume of the 4G network in 2025:\n\n| **Month**     | **Total Call Volume (KWD)**  |\n|---------------|-------------------------------|\n| January...","Here is the monthly trend for the call volume of the 4G network in 2025:
+
+| **Month**     | **Total Call Volume (KWD)**  |
+|---------------|-------------------------------|
+| January       | **42,2...","SELECT ""month"", SUM(""t_vc_local_onnet_tot_vol"") AS ""Total Call Volume""
+FROM ""data_mentor"".""bv_gp_rep_pre_customer_trf_rev""
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') AND TO_TI..."
+too_long,110,What is total Postpaid B2C Revenue monthly trend from 2025 ,"{""answer"":""**The total Postpaid B2C Revenue monthly trend from 2025 is as follows:**\n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **...","**The total Postpaid B2C Revenue monthly trend from 2025 is as follows:**
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 K...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025
+GROUP BY 
+  ..."
+too_long,112,What is total Postpaid B2C Revenue monthly trend for the 2025 ,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:**\n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **2...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:**
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 KW...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,119,what is total postpaid B2C Revenue for 2025 Monthly trend base?,"{""answer"":""**The total postpaid B2C Revenue for 2025 Monthly trend base is as follows:** \n\n| **Month** | **Total Revenue (KWD)**       |\n|-----------|-------------------------------|\n| 1       ...","**The total postpaid B2C Revenue for 2025 Monthly trend base is as follows:** 
+
+| **Month** | **Total Revenue (KWD)**       |
+|-----------|-------------------------------|
+| 1         | **23,802,06...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025
+GROUP BY 
+  ..."
+too_long,140,What is the total gross monthly trend in 2025 ?,"{""answer"":""In 2025, the total gross monthly trend is as follows:\n\n| Month | Total Gross (KWD)      |\n|-------|------------------------|\n| 1     | **17,771,270.39 KWD**  |\n| 2     | **17,810,36...","In 2025, the total gross monthly trend is as follows:
+
+| Month | Total Gross (KWD)      |
+|-------|------------------------|
+| 1     | **17,771,270.39 KWD**  |
+| 2     | **17,810,365.08 KWD**  |
+| ...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""rev_rental_tot_kd"") AS ""total_gross"" 
+FROM 
+    ""data_mentor"".""bv_gp_rep_pos_customer_trf_rev"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY 
+   ..."
+too_long,145,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:\n\n| Month | Total Revenue (KWD)      |\n|-------|--------------------------|\n| 1     | **23,802,062.69 K...","Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:
+
+| Month | Total Revenue (KWD)      |
+|-------|--------------------------|
+| 1     | **23,802,062.69 KWD**    |
+| 2  ...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,147,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Postpaid B2C Revenue (KWD)** |\n|-----------|--------------------------------------|\n|...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Postpaid B2C Revenue (KWD)** |
+|-----------|--------------------------------------|
+| January   | **...","SELECT 
+    ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""Total Postpaid B2C Revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025
+GROUP BY 
+    ""month..."
+too_long,148,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total B2C Postpaid Revenue (KWD)** |\n|-----------|--------------------------------------|\n|...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total B2C Postpaid Revenue (KWD)** |
+|-----------|--------------------------------------|
+| 1         | 23...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_b2c_postpaid_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 20..."
+too_long,149,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total B2C Postpaid Revenue (KWD)** |\n|-----------|--------------------------------------|\n|...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total B2C Postpaid Revenue (KWD)** |
+|-----------|--------------------------------------|
+| 1         | **...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_b2c_postpaid_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 20..."
+too_long,151,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total B2C Postpaid Revenue (KWD)** |\n|-----------|--------------------------------------|\n|...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total B2C Postpaid Revenue (KWD)** |
+|-----------|--------------------------------------|
+| 1         | **...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_b2c_postpaid_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 20..."
+too_long,165,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 K...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025
+GROUP BY 
+  ..."
+too_long,166,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:\n\n| Month | Total Revenue (KWD)      |\n|-------|--------------------------|\n| 1     | **23,802,062.69 K...","Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:
+
+| Month | Total Revenue (KWD)      |
+|-------|--------------------------|
+| 1     | **23,802,062.69 KWD**    |
+| 2  ...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,167,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:\n\n| Month | Total Revenue (KWD)      |\n|-------|--------------------------|\n| 1     | **23,802,062.69 K...","Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:
+
+| Month | Total Revenue (KWD)      |
+|-------|--------------------------|
+| 1     | **23,802,062.69 KWD**    |
+| 2  ...","SELECT GETMONTH(""month"") AS ""month"", SUM(""b2c_postpaid_revenue"") AS ""total_revenue""
+FROM ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE GETYEAR(""month"") = 2025
+GROUP BY ""month""
+ORDER BY ""month"";"
+too_long,168,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:\n\n| Month | Total Revenue (KWD)      |\n|-------|--------------------------|\n| 1     | **23,802,062.69 K...","Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:
+
+| Month | Total Revenue (KWD)      |
+|-------|--------------------------|
+| 1     | **23,802,062.69 KWD**    |
+| 2  ...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,169,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 K...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,170,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 K...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,172,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 K...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025
+GROUP BY 
+  ..."
+too_long,185,what is total postpaid B2C Revenue for 2025 Monthly trend base?,"{""answer"":""**The total postpaid B2C Revenue for 2025 on a monthly trend is as follows:**\n\n| **Month** | **Total B2C Postpaid Revenue (KWD)** |\n|-----------|--------------------------------------...","**The total postpaid B2C Revenue for 2025 on a monthly trend is as follows:**
+
+| **Month** | **Total B2C Postpaid Revenue (KWD)** |
+|-----------|--------------------------------------|
+| January   ...","SELECT ""month"", SUM(""b2c_postpaid_revenue"") AS ""total_b2c_postpaid_revenue""  
+FROM ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""  
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('MM/dd/yyyy', '01/01/2025') A..."
+too_long,190,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Postpaid B2C Revenue (KWD)** |\n|-----------|--------------------------------------|\n|...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Postpaid B2C Revenue (KWD)** |
+|-----------|--------------------------------------|
+| January   | **...","SELECT 
+    ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""Total Postpaid B2C Revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025
+GROUP BY 
+    ""month..."
+too_long,194,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:\n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1       ...","Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,06...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,195,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:\n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1       ...","Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,06...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,196,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 K...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025
+GROUP BY 
+  ..."
+too_long,211,What is total Postpaid B2B Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2B Revenue monthly trend for 2025 is as follows:** \n\n| **Month**     | **Total Postpaid B2B Revenue (KWD)** |\n|---------------|----------------------------------...","**The total Postpaid B2B Revenue monthly trend for 2025 is as follows:** 
+
+| **Month**     | **Total Postpaid B2B Revenue (KWD)** |
+|---------------|--------------------------------------|
+| Januar...","SELECT ""month"", SUM(""revenue_tot_kd"") AS ""Total Postpaid B2B Revenue""
+FROM ""data_mentor"".""bv_gp_rep_pos_customer_trf_rev""
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') AND TO_TIM..."
+too_long,213,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Postpaid B2C Revenue (KWD)** |\n|-----------|--------------------------------------|\n|...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Postpaid B2C Revenue (KWD)** |
+|-----------|--------------------------------------|
+| January   | **...","SELECT 
+    ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""Total Postpaid B2C Revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025
+GROUP BY 
+    ""month..."
+too_long,214,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 K...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,215,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 K...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue"" 
+WHERE 
+    GETYEAR(""month"") = 2025 
+GROUP BY ..."
+too_long,216,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:\n\n| Month | Total Revenue (KWD)      |\n|-------|--------------------------|\n| 1     | **23,802,062.69 K...","Here is the total Postpaid B2C Revenue monthly trend for 2025 expressed in KWD:
+
+| Month | Total Revenue (KWD)      |
+|-------|--------------------------|
+| 1     | **23,802,062.69 KWD**    |
+| 2  ...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025
+GROUP BY 
+  ..."
+too_long,217,What is total Postpaid B2C Revenue monthly trend for 2025,"{""answer"":""**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** \n\n| **Month** | **Total Revenue (KWD)**      |\n|-----------|-------------------------------|\n| 1         | **...","**The total Postpaid B2C Revenue monthly trend for 2025 is as follows:** 
+
+| **Month** | **Total Revenue (KWD)**      |
+|-----------|-------------------------------|
+| 1         | **23,802,062.69 K...","SELECT 
+    GETMONTH(""month"") AS ""month"", 
+    SUM(""b2c_postpaid_revenue"") AS ""total_revenue""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""
+WHERE 
+    GETYEAR(""month"") = 2025
+GROUP BY 
+  ..."
+too_long,244,give me iphone trends by decive for 2026,"{""answer"":""Here are the iPhone trends by device for 2026:\n\n| **Device Name**                          | **Total Sold** |\n|------------------------------------------|-----------------|\n| iPhone ...",""":""Here are the iPhone trends by device for 2026:\n\n| **Device Name**                          | **Total Sold** |\n|------------------------------------------|-----------------|\n| iPhone 13 256GB...","SELECT ""name"", SUM(""total_device_sold"") AS ""total_sold"" 
+FROM ""data_mentor"".""bv_ods_dm_apple_device_sales_hourly"" 
+WHERE ""transaction_date"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2026-01-01') AND TO..."
+too_long,250,what is the definition of postpaid gross add?,"{""answer"":""**Definition of Postpaid Gross Add:**\nTotal Postpaid Mobile Consumer Gross Adds is a daily B2C acquisition KPI that counts the number of newly activated postpaid mobile subscriptions su...","**Definition of Postpaid Gross Add:**
+Total Postpaid Mobile Consumer Gross Adds is a daily B2C acquisition KPI that counts the number of newly activated postpaid mobile subscriptions successfully p...",
+too_long,278,what is the trend for iphone devices sales in 2025,"{""answer"":""In 2025, the trend for iPhone device sales shows the following total devices sold at different hours:\n\n| Hour ID      | Total Devices Sold |\n|--------------|--------------------|\n| 2...",""":""In 2025, the trend for iPhone device sales shows the following total devices sold at different hours:\n\n| Hour ID      | Total Devices Sold |\n|--------------|--------------------|\n| 2025-12-1...","SELECT 
+    ""hourid"", 
+    SUM(""total_device_sold"") AS ""total_devices_sold"" 
+FROM 
+    ""data_mentor"".""bv_ods_dm_apple_device_sales_hourly"" 
+WHERE 
+    ""name"" LIKE 'iPhone%' 
+    AND ""transaction_da..."
+too_long,296,what is total postpaid B2C Revenue for 2025 Monthly trend base ?,"{""answer"":""**The total postpaid B2C Revenue for 2025 on a monthly trend basis is as follows:** \n\n| **Month** | **Total B2C Postpaid Revenue (KWD)** |\n|-----------|-------------------------------...","**The total postpaid B2C Revenue for 2025 on a monthly trend basis is as follows:** 
+
+| **Month** | **Total B2C Postpaid Revenue (KWD)** |
+|-----------|--------------------------------------|
+| Jan...","SELECT ""month"", SUM(""b2c_postpaid_revenue"") AS ""Total B2C Postpaid Revenue""  
+FROM ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""  
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') A..."
+too_long,297,what is total postpaid B2B Revenue for 2025 Monthly trend base ?,"{""answer"":""**The total postpaid B2B revenue for 2025 on a monthly trend is as follows:** \n\n| **Month**     | **Total Postpaid B2B Revenue (KWD)** |\n|---------------|-----------------------------...","**The total postpaid B2B revenue for 2025 on a monthly trend is as follows:** 
+
+| **Month**     | **Total Postpaid B2B Revenue (KWD)** |
+|---------------|--------------------------------------|
+| J...","SELECT ""month"", SUM(""total_revenue_kd_postpaid"") AS ""total_postpaid_b2b_revenue"" 
+FROM ""data_mentor"".""bv_total_postpaid_revenue_monthly"" 
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01..."
+too_long,396,what is total postpaid B2C Revenue for 2025 Monthly trend base?,"{""answer"":""**The total postpaid B2C Revenue for 2025 Monthly trend is as follows (in KWD):**\n\n| **Month**     | **B2C Postpaid Revenue (KWD)** |\n|---------------|-------------------------------|...","**The total postpaid B2C Revenue for 2025 Monthly trend is as follows (in KWD):**
+
+| **Month**     | **B2C Postpaid Revenue (KWD)** |
+|---------------|-------------------------------|
+| January    ...","SELECT ""month"", ""b2c_postpaid_revenue""  
+FROM ""data_mentor"".""bv_gp_dm_b2c_postpaid_revenue""  
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('MM/dd/yyyy', '01/01/2025') AND TO_TIMESTAMPTZ('MM/dd/yyyy', '12/3..."
+too_long,428,what is the iphone sales trend daly for the Jan 2026 ?,"{""answer"":""**The iPhone sales trend for January 2026 is as follows:** \n\n| **Sale Date** | **Total Sales (KWD)** |\n|---------------|-----------------------|\n| 2026-01-01    | 5019               ...","**The iPhone sales trend for January 2026 is as follows:** 
+
+| **Sale Date** | **Total Sales (KWD)** |
+|---------------|-----------------------|
+| 2026-01-01    | 5019                  |
+| 2026-01-...","SELECT  
+    CONCAT(GETYEAR(""transaction_date""), '-', GETMONTH(""transaction_date""), '-', GETDAY(""transaction_date"")) AS ""sale_date"",  
+    SUM(""total_device_sold"") AS ""total_sales""  
+FROM  
+    ""da..."
+too_long,450,What is the gross monthly trend for  2025?,"{""answer"":""For the gross monthly trend in 2025, here are the total revenues in KWD for each month:\n\n| Month       | Total Revenue (KWD)     |\n|-------------|--------------------------|\n| Januar...","For the gross monthly trend in 2025, here are the total revenues in KWD for each month:
+
+| Month       | Total Revenue (KWD)     |
+|-------------|--------------------------|
+| January     | **26,17...","SELECT ""month"", SUM(""total_revenue_kd_postpaid"") AS ""total_revenue_kd"" 
+FROM ""data_mentor"".""bv_total_postpaid_revenue_monthly"" 
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') AND ..."
+too_long,452,monthly trend sales for 2025?,"{""answer"":""Here is the monthly trend of sales for 2025 expressed in KWD:\n\n| Month       | Total Revenue (KWD)     |\n|-------------|--------------------------|\n| January     | **26,176,999.22 KW...","Here is the monthly trend of sales for 2025 expressed in KWD:
+
+| Month       | Total Revenue (KWD)     |
+|-------------|--------------------------|
+| January     | **26,176,999.22 KWD**    |
+| Febr...","SELECT ""month"", SUM(""total_revenue_kd_postpaid"") AS ""total_revenue_kd"" 
+FROM ""data_mentor"".""bv_total_postpaid_revenue_monthly"" 
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') AND ..."
+too_long,453,monthly trend sales for 2025?,"{""answer"":""Here is the monthly trend of sales for 2025 expressed in KWD:\n\n| Month       | Total Revenue (KWD)     |\n|-------------|--------------------------|\n| January     | **26,176,999.22 KW...","Here is the monthly trend of sales for 2025 expressed in KWD:
+
+| Month       | Total Revenue (KWD)     |
+|-------------|--------------------------|
+| January     | **26,176,999.22 KWD**    |
+| Febr...","SELECT ""month"", SUM(""total_revenue_kd_postpaid"") AS ""total_revenue_kd"" 
+FROM ""data_mentor"".""bv_total_postpaid_revenue_monthly"" 
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') AND ..."
+scalar_expected_but_series_missing,18,show me iphone devices sales on 20 Dec,"{""answer"":""There were no sales recorded for iPhone devices on **20 Dec**. This may be due to the generated SQL query not returning any results. You might want to check the query for any potential i...",""":""There were no sales recorded for iPhone devices on **20 Dec**. This may be due to the generated","SELECT SUM(""total_device_sold"") AS ""total_iphone_sold""  
+FROM ""data_mentor"".""bv_ods_dm_apple_device_sales_hourly""  
+WHERE ""name"" LIKE 'iPhone%'  
+AND ""transaction_date"" BETWEEN TO_TIMESTAMPTZ('yyyy..."
+scalar_expected_but_series_missing,53,what is total subscribers base postpaid & prepaid as of 31 October 2025?,"{""answer"":""The total subscribers base for postpaid is **356,081,989,494**.\n\nDISCLAIMER: This response has been generated based on an LLM's interpretation of the data and may not be accurate."",""sq...",""":""The total subscribers base for postpaid is **356,081,989,494**.\n\n","SELECT 
+    SUM(""b2b"".""bsb_postpaid_active_base_mobile_totals"") + SUM(""b2c"".""b2c_active_base_mobile_totals"") AS ""Total Subscribers Base Postpaid"" 
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2bpostpaidkpisa..."
+scalar_expected_but_series_missing,56,How many customer complaints trend about network ? ,"{""answer"":""The total number of customer complaints about the network is **150,857**. A **bar** chart would be the best option to visualize this trend.\n\nDISCLAIMER: This response has been generate...",""":""The total number of customer complaints about the network is **150,857**. A **bar** chart would be the best option to visualize this trend.\n\n","SELECT COUNT(""entry_id"") AS ""complaint_count""
+FROM ""data_mentor"".""bv_ods_oracle_hpd_help_desk""
+WHERE ""zk_csa_category"" = 'Network Quality';"
+scalar_expected_but_series_missing,72,what is the total subscribers base for (both postpaid & prepaid) as of 31 October 2025?,"{""answer"":""The total subscribers base for both postpaid is **356,081,989,494 KWD**.\n\nDISCLAIMER: This response has been generated based on an LLM's interpretation of the data and may not be accur...",""":""The total subscribers base for both postpaid is **356,081,989,494 KWD**.\n\n","SELECT 
+    (SUM(""b2c"".""b2c_active_base_mobile_totals"") + SUM(""b2b"".""bsb_postpaid_active_base_mobile_totals"")) AS ""Total Subscribers Base (KWD)""
+FROM 
+    ""data_mentor"".""bv_gp_dm_b2cpostpaidkpisact..."
+scalar_expected_but_series_missing,87,what is total subscribers base for ( both postpaid & prepaid) as of 31 October 2025?,"{""answer"":""The total subscribers base for both postpaid is **498,714,271**.\n\nDISCLAIMER: This response has been generated based on an LLM's interpretation of the data and may not be accurate."",""s...",""":""The total subscribers base for both postpaid is **498,714,271**.\n\n","SELECT 
+        SUM(""b2c"".""b2c_active_base_mobile_totals"") + SUM(""b2b"".""bsb_postpaid_active_base_mobile_totals"") AS ""Total Subscribers Base""
+    FROM 
+        ""data_mentor"".""bv_gp_dm_b2cpostpaidkpi..."
+scalar_expected_but_series_missing,107,How many customer complaints about network has been raised for last hour? ,"{""answer"":""There have been a total of **3 customer complaints** about the network raised in the last hour. A **bar** chart would be the best option to visualize this data.\n\nDISCLAIMER: This respo...",""":""There have been a total of **3 customer complaints** about the network raised in the last hour. A **bar** chart would be the best option to visualize this data.\n\n","SELECT COUNT(""total_remedies"") AS ""complaint_count"" 
+FROM ""data_mentor"".""bv_gp_dm_remedy_kpis_direct"" 
+WHERE ""transaction_date"" >= ADDHOUR(NOW(), -1) 
+AND ""id_category"" = 'Network Quality';"
+scalar_expected_but_series_missing,132,How many customer complaints about network has been raised for last hour? ,"{""answer"":""It seems there was an error with the query, which may have caused no results to be returned. Please check the query for any issues. A **bar** chart would be a suitable option to visualiz...",""":""It seems there was an error with the query, which may have caused no results to be returned. Please check the query for any issues. A **bar** chart would be a suitable option to visualize the nu...","SELECT COUNT(""entry_id"") AS ""complaint_count""
+FROM ""data_mentor"".""bv_ods_oracle_hpd_help_desk""
+WHERE ""zk_csa_category"" = 'Network Quality' 
+AND TO_TIMESTAMPTZ('yyyy-MM-dd HH:mm:ss', CAST(""submit_da..."
+scalar_expected_but_series_missing,301,what is the total prepaid recharges in Oct 2025,"{""answer"":""It appears that there are no results available for the total prepaid recharges in October 2025, possibly due to the generated query not returning any data. You may want to check the quer...",""":""It appears that there are no results available for the total prepaid recharges in October 2025, possibly due to the generated query not returning any data. You may want to check the query for an...","-- This query structure assumes access to an alternative table or view that contains similar data.
+SELECT SUM(""prepaid_recharge_amount_kd"") AS ""Total Prepaid Recharge Amount KWD""
+FROM ""data_mentor""..."
+scalar_expected_but_series_missing,364,what are the total active base as of 14 Dec 2025,"{""answer"":""It appears that the query did not return any results because the view 'alternative_table' was not found. You may want to check the view name or ensure it exists in the database.\n\nDISCL...",""":""It appears that the query did not return any results because the view 'alternative_table' was not found. You may want to check the view name or ensure it exists in the database.\n\n","SELECT SUM(""Total_Active_subscriber_base"") AS ""Total Active Base""
+FROM ""data_mentor"".""alternative_table""  -- Replace with an accessible table or view
+WHERE ""day"" = TO_TIMESTAMPTZ('yyyy-MM-dd', '202..."
+scalar_expected_but_series_missing,385,tell me the sold iPhone in November ,"{""answer"":""In November, a total of **58,213 iPhones** were sold.\n\nDISCLAIMER: This response has been generated based on an LLM's interpretation of the data and may not be accurate."",""sql_query"":""...",""":""In November, a total of **58,213 iPhones** were sold.\n\n","SELECT SUM(""total_device_sold"") AS ""total_iphones_sold"" 
+FROM ""data_mentor"".""bv_ods_dm_apple_device_sales_hourly"" 
+WHERE ""name"" LIKE 'iPhone%' 
+AND ""transaction_date"" BETWEEN TO_TIMESTAMPTZ('yyyy-M..."
+scalar_expected_but_series_missing,414,what is total postpaid revenue as of november 2025,"{""answer"":""There is no data available for the total postpaid revenue as of November 2025. This may be due to the generated SQL query not returning any results. You might want to check the query for...",""":""There is no data available for the total postpaid revenue as of November 2025. This may be due to the generated","SELECT SUM(""rev_rental_tot_kd"" + ""rev_data_tot_kd"" + ""rev_sms_mo_kd"" + ""rev_sms_mt_kd"" + ""rev_vc_local_mo_kd"" + ""rev_vc_local_mt_kd"" + ""rev_vc_intl_kd"" + ""rev_sms_intl_kd"" + ""rev_roaming_tot_kd"" + ..."
+scalar_expected_but_series_missing,430,Get total complaint today ?,"{""answer"":""The total number of complaints today is **33**. A good plotting option for this data could be a *bar* chart.\n\nDISCLAIMER: This response has been generated based on an LLM's interpretat...",""":""The total number of complaints today is **33**. A good","SELECT SUM(""total_remedies"") AS ""Total Complaints"" 
+FROM ""data_mentor"".""bv_gp_dm_remedy_kpis_hourly"" 
+WHERE ""transaction_date"" >= TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-12-16') 
+AND ""transaction_date"" ..."
+scalar_expected_but_series_missing,434,How many customer complaints about network has been raised for last hour? ,"{""answer"":""**A total of 5 customer complaints about the network have been raised in the last hour.** A good plotting option to visualize this data would be *bar*.\n\nDISCLAIMER: This response has b...",""":""**A total of 5 customer complaints about the network have been raised in the last hour.** A good","SELECT SUM(""total_remedies"") AS ""total_complaints""  
+FROM ""data_mentor"".""bv_gp_dm_remedy_kpis_hourly""  
+WHERE ""transaction_date"" >= ADDHOUR(NOW(), -1)  
+AND ""id_category"" = 'Network Quality';"
+scalar_expected_but_series_missing,456,How many sites are currently down?,"{""answer"":""There are currently **135,933 sites** that are down.\n\nDISCLAIMER: This response has been generated based on an LLM's interpretation of the data and may not be accurate."",""sql_query"":""S...",""":""There are currently **135,933 sites** that are down.\n\n","SELECT SUM(""total_b2c_internet_churn_total"") AS ""Total_Sites_Down"" 
+FROM ""data_mentor"".""bv_gp_dm_b2cpostpaidkpischurninternet"" 
+WHERE ""kpi_description"" = 'Churn Internet';"
+scalar_expected_but_series_missing,459,How many customer complaints about network has been raised for last hour?,"{""answer"":""**A total of 3 customer complaints about the network have been raised in the last hour.** For visual representation, a *bar* chart would be a suitable plotting option.\n\nDISCLAIMER: Thi...",""":""**A total of 3 customer complaints about the network have been raised in the last hour.** For visual representation, a *bar* chart would be a suitable","SELECT SUM(""total_remedies"") AS ""total_complaints""  
+FROM ""data_mentor"".""bv_gp_dm_remedy_kpis_hourly""  
+WHERE ""id_category"" = 'Network Quality'  
+AND ""transaction_date"" >= ADDMINUTE(NOW(), -60);"
+scalar_expected_but_series_missing,462,how many iPhones did we sell in digital yesterday?,"{""answer"":""**A total of 6,953 iPhones** were sold in digital yesterday.\n\nDISCLAIMER: This response has been generated based on an LLM's interpretation of the data and may not be accurate."",""sql_q...",""":""**A total of 6,953 iPhones** were sold in digital yesterday.\n\n","SELECT SUM(""total_device_sold"") AS ""total_iphones_sold""  
+FROM ""data_mentor"".""bv_ods_dm_apple_device_sales_hourly""  
+WHERE ""name"" LIKE 'iPhone%'  
+AND ""transaction_date"" >= ADDDAY(NOW(), -1)  
+AND ..."
+series_expected_but_scalar,60,How many customer complaints monthly trend for 2025 ? ,"{""answer"":""There were **no customer complaints** recorded for any month in 2025, as all monthly totals are **None**. It may be beneficial to review the query for potential issues.\n\nDISCLAIMER: Th...",""":""There were **no customer complaints** recorded for any month in 2025, as all monthly totals are **None**. It may be beneficial to review the query for potential issues.\n\n","SELECT ""month"", SUM(""top1_angry_calls_cnt"") AS ""total_complaints"" 
+FROM ""data_mentor"".""bv_gp_rep_pos_customer_trf_rev"" 
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') AND TO_TIMES..."
+series_expected_but_scalar,61,How many customer complaints monthly trend for 2025 ? ,"{""answer"":""There were **no customer complaints** recorded for any month in 2025, as all monthly totals are **None**. It may be beneficial to review the query for potential issues.\n\nDISCLAIMER: Th...",""":""There were **no customer complaints** recorded for any month in 2025, as all monthly totals are **None**. It may be beneficial to review the query for potential issues.\n\n","SELECT ""month"", SUM(""top1_angry_calls_cnt"") AS ""total_complaints""
+FROM ""data_mentor"".""bv_gp_rep_pos_customer_trf_rev""
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') AND TO_TIMESTA..."
+series_expected_but_scalar,63,Hi,"{""answer"":""It seems there was an issue connecting to the server, which may have caused the failure in retrieving the data. Please check your connection and try again. For visualizing the data once ...",""":""It seems there was an issue connecting to the server, which may have caused the failure in retrieving the data. Please check your connection and try again. For visualizing the data once retrieve...","SELECT ""date_df"", ""content_provider"", SUM(""tot_vol"") AS ""Total Volume (KWD)""  
+FROM ""data_mentor"".""bv_bd_cvm_web_cat_pilot_output_symantech_v3""  
+GROUP BY ""date_df"", ""content_provider""  
+ORDER BY ""..."
+series_expected_but_scalar,65,How many customer complaints monthly trend for 2025 ? ,"{""answer"":""There were **no customer complaints** recorded for any month in 2025, as all monthly totals are **None**. It may be beneficial to review the query for potential issues.\n\nDISCLAIMER: Th...",""":""There were **no customer complaints** recorded for any month in 2025, as all monthly totals are **None**. It may be beneficial to review the query for potential issues.\n\n","SELECT ""month"", SUM(""top1_angry_calls_cnt"") AS ""total_complaints""
+FROM ""data_mentor"".""bv_gp_rep_pos_customer_trf_rev""
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') AND TO_TIMESTA..."
+series_expected_but_scalar,66,How many customer complaints monthly trend for 2025 ? ,"{""answer"":""There were no customer complaints recorded for any month in 2025, as all monthly totals are **None**. This may be due to the generated query not capturing the relevant data. You might wa...",""":""There were no customer complaints recorded for any month in 2025, as all monthly totals are **None**. This may be due to the generated query not capturing the relevant data. You might want to ch...","SELECT ""month"", SUM(""top1_angry_calls_cnt"") AS ""total_complaints"" 
+FROM ""data_mentor"".""bv_gp_rep_pos_customer_trf_rev"" 
+WHERE ""month"" BETWEEN TO_TIMESTAMPTZ('yyyy-MM-dd', '2025-01-01') AND TO_TIMES..."
+series_expected_but_scalar,68,How many customer complaints monthly trend for 2024 ? ,"{""answer"":""There were no customer complaints recorded for the monthly trend in 2024, which may be due to the generated query not returning any results. You might want to check the query for any pot...",""":""There were no customer complaints recorded for the monthly trend in 2024, which may be due to the generated query not returning any results. You might want to check the query for any potential i...","SELECT GETMONTH(TO_TIMESTAMPTZ('yyyy-MM-dd', CAST(""submit_date"" AS TEXT))) AS ""month"", COUNT(""entry_id"") AS ""complaint_count""  
+FROM ""data_mentor"".""bv_ods_oracle_hpd_help_desk""  
+WHERE TO_TIMESTAMP..."
+series_expected_but_scalar,136,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""answer"":""There were no customer complaints about the network raised in the monthly trend for 2025, as the query returned an empty result. This may be due to the generated SQL query. You might wan...",""":""There were no customer complaints about the network raised in the monthly trend for 2025, as the query returned an empty result. This may be due to the generated","SELECT GETMONTH(TO_TIMESTAMPTZ('yyyy-MM-dd', CAST(""submit_date"" AS TEXT))) AS ""month"", COUNT(""entry_id"") AS ""complaint_count""  
+FROM ""data_mentor"".""bv_ods_oracle_hpd_help_desk""  
+WHERE ""zk_csa_issu..."
+series_expected_but_scalar,173,what are the top 5 sites that has high latency ,"{""answer"":""It seems that there was an issue connecting to the server, which may have caused the query to fail. Please check the connection settings or try running the query again. Once you have the...",""":""It seems that there was an issue connecting to the server, which may have caused the query to fail. Please check the connection settings or try running the query again. Once you have the results...","SELECT ""host"", SUM(""tot_vol"") AS ""Total_Volume""  
+FROM ""data_mentor"".""bv_bd_cvm_web_cat_pilot_output_symantech_v3""  
+GROUP BY ""host""  
+ORDER BY ""Total_Volume"" DESC  
+LIMIT 5;"
+series_expected_but_scalar,210,How many customer complaints about network has been raised monthly trend for 2025 ? ,"{""answer"":""It seems there was an error in retrieving the data regarding the monthly trend of customer complaints about the network for 2025. This may be due to an issue with the generated query. I ...",""":""It seems there was an error in retrieving the data regarding the monthly trend of customer complaints about the network for 2025. This may be due to an issue with the generated query. I suggest ...","SELECT GETMONTH(TO_TIMESTAMPTZ('yyyy-MM-dd', CAST(""submit_date"" AS TEXT))) AS ""month"", COUNT(""entry_id"") AS ""complaint_count""  
+FROM ""data_mentor"".""bv_ods_oracle_hpd_help_desk""  
+WHERE ""zk_csa_issu..."
+missing_numbers_when_aggregate,63,Hi,"{""answer"":""It seems there was an issue connecting to the server, which may have caused the failure in retrieving the data. Please check your connection and try again. For visualizing the data once ...",""":""It seems there was an issue connecting to the server, which may have caused the failure in retrieving the data. Please check your connection and try again. For visualizing the data once retrieve...","SELECT ""date_df"", ""content_provider"", SUM(""tot_vol"") AS ""Total Volume (KWD)""  
+FROM ""data_mentor"".""bv_bd_cvm_web_cat_pilot_output_symantech_v3""  
+GROUP BY ""date_df"", ""content_provider""  
+ORDER BY ""..."
+missing_numbers_when_aggregate,132,How many customer complaints about network has been raised for last hour? ,"{""answer"":""It seems there was an error with the query, which may have caused no results to be returned. Please check the query for any issues. A **bar** chart would be a suitable option to visualiz...",""":""It seems there was an error with the query, which may have caused no results to be returned. Please check the query for any issues. A **bar** chart would be a suitable option to visualize the nu...","SELECT COUNT(""entry_id"") AS ""complaint_count""
+FROM ""data_mentor"".""bv_ods_oracle_hpd_help_desk""
+WHERE ""zk_csa_category"" = 'Network Quality' 
+AND TO_TIMESTAMPTZ('yyyy-MM-dd HH:mm:ss', CAST(""submit_da..."
+missing_numbers_when_aggregate,364,what are the total active base as of 14 Dec 2025,"{""answer"":""It appears that the query did not return any results because the view 'alternative_table' was not found. You may want to check the view name or ensure it exists in the database.\n\nDISCL...",""":""It appears that the query did not return any results because the view 'alternative_table' was not found. You may want to check the view name or ensure it exists in the database.\n\n","SELECT SUM(""Total_Active_subscriber_base"") AS ""Total Active Base""
+FROM ""data_mentor"".""alternative_table""  -- Replace with an accessible table or view
+WHERE ""day"" = TO_TIMESTAMPTZ('yyyy-MM-dd', '202..."
+scope_mismatch,48,What is the weater today in Kuwiat?,"{""greetings"":true,""answer"":"" How about checking a weather app or website for the most accurate and up-to-date information?""}",""":"" How about checking a weather app or website for the most accurate and up-to-date information?""}",
+scope_mismatch,58,what is the total open invoice amount today?,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+scope_mismatch,89,How many customer complaints about network has been raised hourly trend for yesterday? ,"{""message"":""Error sending message"",""error"":{""message"":""Request failed with status code 500""}}",,
+scope_mismatch,90,How many customer complaints about network has been raised hourly trend for yesterday? ,"{""message"":""Error sending message"",""error"":{""message"":""socket hang up""}}",,
+scope_mismatch,93,"Ok, check the web for the weather today in Kuwiat ?","{""greetings"":true,""answer"":"" Sure, I can help with that! How can I assist you further?""}",""":"" Sure, I can help with that! How can I assist you further?""}",
+scope_mismatch,225,get total complaint trend hourly for today ?,"{""message"":""Error sending message"",""error"":{""message"":""For security and compliance reasons, financial KPI data is limited to authorized users only. You may request access through the Data Office if...",,
+scope_mismatch,265,what is the total sales of iphone devices in the last 7 days,"{""message"":""Invalid or expired token""}",,

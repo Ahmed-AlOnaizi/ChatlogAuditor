@@ -1,0 +1,27 @@
+Key Findings:
+
+Data volume: 463 chatlog records, 8 unique users.
+Nulls: Some columns (cookieid, cookiesid, username, denodorole) have moderate-to-high null rates (10–50%), but core fields (userrequest, airesponse) are mostly complete (≥95% filled).
+Token usage: Input tokens per response are very high (mean ~18,700, max 154,886), output tokens are much lower (mean ~581). This suggests complex queries or large context windows.
+Response completeness: Only 43% of responses have all core components (answer, SQL, explanation, tokens, timing). This is below ideal for robust analytics or auditability.
+
+Answer quality:
+44% of answers are empty or placeholders (e.g., “N/A”, “not available”, apologies, etc.).
+10% are too long (>600 chars), which may impact user readability.
+3–4% show mismatches between SQL intent and answer format (e.g., scalar vs. series).
+1.5% have scope mismatches (e.g., date range in request not reflected in answer).
+Chart suggestions are always suitable or not present (0% flagged).
+Mean answer length is 239 chars; mean numbers per answer is 3.5.
+Overall Insight:
+
+Strengths:
+
+Most technical fields are present and parseable.
+Token and timing data is available for many rows.
+Charting and SQL/answer alignment issues are rare.
+Weaknesses:
+
+Nearly half of user-facing answers are empty or placeholders—this is a major user experience problem.
+Completeness is below 50%, meaning many responses are missing key context or metadata.
+Some answers are excessively long, which can confuse users.
+Null rates in user/session fields may limit user-level or session-level analysis.
